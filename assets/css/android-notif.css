@@ -1,0 +1,69 @@
+/*
+  Android notifications (screens/notif-*.html), drawn as the app draws its own in onboarding
+  (ui/screen/onboarding/AndroidIllustrations.kt): a light shade band around a white card, the
+  system font, 1 CSS px = 1 dp. They show Android, not obleek, so they keep Android's look.
+*/
+
+.anotif {
+  background: #DCDCDA;
+  border-radius: 29px;
+  padding: 5px;
+  box-shadow: var(--shadow);
+  font-family: Roboto, "Google Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-align: left;
+}
+.anotif-card {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.anotif-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.anotif-tile {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #E4E4E2;
+  color: #1A1A1A;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+.anotif-tile.round { border-radius: 50%; }
+.anotif-tile svg { width: 30px; height: 30px; display: block; }
+.anotif-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.anotif-head { font-size: 13px; line-height: 18px; color: #5F5F5D; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+.anotif-title { font-size: 15px; line-height: 20px; font-weight: 500; color: #1A1A1A; }
+.anotif-body { font-size: 14px; line-height: 20px; color: #4A4A48; }
+.anotif-actions { display: flex; gap: 8px; }
+/* Three equal pills, as the app draws them; a label that doesn't fit (bg on a phone) ends in
+   an ellipsis, as Android shortens notification actions. */
+.anotif-actions span {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 38px;
+  padding: 0 8px;
+  border-radius: 19px;
+  background: #EDEDEB;
+  color: #1A1A1A;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 38px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

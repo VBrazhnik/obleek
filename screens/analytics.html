@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Analytics · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .phone-frame { width: 375px; max-width: none; flex: none; margin: 0; }
+  .phone-frame .phone { zoom: 1; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="phone-frame">
+<div class="phone" aria-hidden="true">
+  <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+    <div class="app">
+      <div class="scroll">
+        <div class="period-head">
+          <span class="circle-btn"><i class="fa-solid fa-chevron-left"></i></span>
+          <span class="period-title">{{app_month_label}}<i class="fa-solid fa-chevron-down"></i></span>
+          <span class="circle-btn off"><i class="fa-solid fa-chevron-right"></i></span>
+        </div>
+        <div class="filter-chip"><span><i class="fa-solid fa-plus"></i>{{app_filter}}</span></div>
+        <div class="hero-total">
+          <div class="amount tnum">−443<span class="fr">.89</span> $</div>
+          <div class="t-meta tnum">{{app_compare_less:22}}</div>
+        </div>
+        <div class="an-title">{{app_calendar}}</div>
+        <div class="weekdays">{{app_weekdays}}</div>
+        <div class="heat">{{app_heat_lead}}<span>1</span><span>2</span><span style="background:color-mix(in srgb, var(--accent) 30%, transparent)">3</span><span style="background:color-mix(in srgb, var(--accent) 39%, transparent)">4</span><span>5</span><span style="background:color-mix(in srgb, var(--accent) 26%, transparent)">6</span><span>7</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 63%, transparent)">8</span><span style="background:color-mix(in srgb, var(--accent) 23%, transparent)">9</span><span style="background:color-mix(in srgb, var(--accent) 33%, transparent)">10</span><span>11</span><span>12</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 90%, transparent)">13</span><span style="background:color-mix(in srgb, var(--accent) 29%, transparent)">14</span><span style="background:color-mix(in srgb, var(--accent) 21%, transparent)">15</span><span>16</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 56%, transparent)">17</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 75%, transparent)">18</span><span>19</span><span style="background:color-mix(in srgb, var(--accent) 37%, transparent)">20</span><span style="background:color-mix(in srgb, var(--accent) 31%, transparent)">21</span><span>22</span><span>23</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 53%, transparent)">24</span><span style="background:color-mix(in srgb, var(--accent) 32%, transparent)">25</span><span>26</span><span style="background:color-mix(in srgb, var(--accent) 39%, transparent)">27</span><span style="background:color-mix(in srgb, var(--accent) 26%, transparent)">28</span><span>29</span><span>30</span><span>31</span>{{app_heat_trail}}</div>
+        <div class="heat-prompt">{{app_heat_prompt}}</div>
+        <div class="an-title">{{app_categories}}</div>
+        <div class="an-caption t-meta">{{app_change_caption}}</div>
+        <div class="cat-row">
+          <span class="tile"><i class="fa-solid fa-bag-shopping"></i></span>
+          <div class="body">
+            <div class="line1"><span class="name t-title-s"><span class="ellipsis">{{cat_shopping}}</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−214<span class="fr">.19</span> $</span></div>
+            <div class="line2"><span class="share t-meta tnum">{{pct:48}}</span></div>
+            <div class="cat-bar"><span style="width:100%"></span></div>
+          </div>
+        </div>
+        <div class="cat-row">
+          <span class="tile"><i class="fa-solid fa-utensils"></i></span>
+          <div class="body">
+            <div class="line1"><span class="name t-title-s"><span class="ellipsis">{{cat_food_drink}}</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−85<span class="fr">.65</span> $</span></div>
+            <div class="line2"><span class="share t-meta tnum">{{pct:19}}</span><span class="change t-meta tnum"><i class="fa-solid fa-arrow-down"></i>{{pct:77}}</span></div>
+            <div class="cat-bar"><span style="width:39.99%"></span></div>
+          </div>
+        </div>
+        <div class="cat-row">
+          <span class="tile"><i class="fa-solid fa-bus"></i></span>
+          <div class="body">
+            <div class="line1"><span class="name t-title-s"><span class="ellipsis">{{cat_transport}}</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−67<span class="fr">.75</span> $</span></div>
+            <div class="line2"><span class="share t-meta tnum">{{pct:15}}</span><span class="change t-meta tnum"><i class="fa-solid fa-arrow-down"></i>{{pct:64}}</span></div>
+            <div class="cat-bar"><span style="width:31.63%"></span></div>
+          </div>
+        </div>
+        <div class="cat-row">
+          <span class="tile"><i class="fa-solid fa-house"></i></span>
+          <div class="body">
+            <div class="line1"><span class="name t-title-s"><span class="ellipsis">{{cat_housing}}</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−41<span class="fr">.30</span> $</span></div>
+            <div class="line2"><span class="share t-meta tnum">{{pct:9}}</span></div>
+            <div class="cat-bar"><span style="width:19.28%"></span></div>
+          </div>
+        </div>
+        <div class="cat-row">
+          <span class="tile"><i class="fa-solid fa-gift"></i></span>
+          <div class="body">
+            <div class="line1"><span class="name t-title-s"><span class="ellipsis">{{cat_gifts}}</span></span><span class="amount t-title-s tnum">−35 $</span></div>
+            <div class="line2"><span class="share t-meta tnum">{{pct:8}}</span></div>
+            <div class="cat-bar"><span style="width:16.34%"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="page-switch"><span class="on">{{app_section_expenses}}</span><span>{{app_section_income}}</span><span>{{app_section_capital}}</span></div>
+      <div class="tabbar"><i class="fa-solid fa-list"></i><i class="fa-solid fa-wallet"></i><i class="fa-solid fa-chart-column on"></i><i class="fa-solid fa-gear"></i></div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- /screen -->
+</body>
+</html>

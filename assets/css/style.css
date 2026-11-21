@@ -264,14 +264,13 @@ h1 {
     flex: 0 1 344px;
   min-width: 0;
 }
+/* The notification is wider than the phone but never wider than the hero's visual column. */
+.hero-visual { container-type: inline-size; }
 .hero-notif {
-  width: 100%;
-  max-width: 344px;
-  margin: 0 auto;
-  padding: 15px 17px 16px;
+  align-self: center;
+  width: 420px;
+  max-width: 100cqw;
 }
-.hero-notif .notif-title { font-size: 15px; }
-.hero-notif .notif-body { font-size: 13.5px; }
 .hero-mascot {
   width: 152px;
   margin: 0 0 22px;
@@ -294,7 +293,6 @@ h1 {
   overflow: hidden;
 }
 .phone-frame .phone { zoom: 0.8; }
-.phone-frame .screen { scrollbar-width: none; }
 @media (max-width: 880px) {
   .phone-frame { pointer-events: none; }
 }
@@ -536,43 +534,6 @@ h1 {
   font-size: 15px;
   font-weight: 600;
     color: var(--ink);
-}
-
-.notif {
-  background: #FEFEFD;
-  color: #161616;
-  border-radius: 24px;
-  padding: 16px 20px 18px;
-  box-shadow: var(--shadow);
-}
-.notif-head {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 11px;
-}
-.notif-icon {
-  width: 28px; height: 28px;
-  border-radius: 50%;
-  background: #161616;
-  color: #FEFEFD;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 12.5px;
-  flex: 0 0 auto;
-}
-.notif-icon svg { width: 18px; height: 18px; }
-.notif-app { font-size: 14px; color: #3C3C3A; }
-.notif-sep, .notif-time { font-size: 14px; color: #6E6E69; }
-.notif-title {
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  margin: 0 0 3px;
-}
-.notif-body {
-  font-size: 15px;
-  color: #262624;
-  margin: 0;
 }
 
 .tx-card {

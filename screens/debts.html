@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Debts · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .phone-frame { width: 375px; max-width: none; flex: none; margin: 0; }
+  .phone-frame .phone { zoom: 1; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="phone-frame">
+<div class="phone" aria-hidden="true">
+  <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+    <div class="app">
+      <div class="scroll">
+        <div class="top-head">
+          <span class="balance t-headline tnum">≈ 6 518<span class="fr">.96</span> $</span>
+          <span class="circle-btn"><i class="fa-solid fa-chart-pie"></i></span>
+          <span class="circle-btn"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="group-head first"><span class="t-title-l ellipsis">{{app_owe_me}}</span><span class="total t-label-l tnum">230 $</span></div>
+        <div class="rows">
+          <div class="acct-row">
+            <span class="tile letter">{{initial:person_jordan}}</span>
+            <span class="text t-title-s ellipsis">{{person_jordan}}</span>
+            <span class="amount t-label-l tnum">200 $</span>
+          </div>
+          <div class="acct-row">
+            <span class="tile letter">{{initial:person_kate}}</span>
+            <span class="text t-title-s ellipsis">{{person_kate}}</span>
+            <span class="amount t-label-l tnum">30 $</span>
+          </div>
+        </div>
+        <div class="group-head"><span class="t-title-l ellipsis">{{app_i_owe}}</span><span class="total t-label-l tnum">−25 $</span></div>
+        <div class="rows">
+          <div class="acct-row">
+            <span class="tile letter">{{initial:person_alex}}</span>
+            <span class="text t-title-s ellipsis">{{person_alex}}</span>
+            <span class="amount t-label-l tnum neg">−25 $</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-switch"><span>{{tab_accounts}}</span><span class="on">{{app_group_debts}}</span></div>
+      <div class="tabbar"><i class="fa-solid fa-list"></i><i class="fa-solid fa-wallet on"></i><i class="fa-solid fa-chart-column"></i><i class="fa-solid fa-gear"></i></div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- /screen -->
+</body>
+</html>

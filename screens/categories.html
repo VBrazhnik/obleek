@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Category tree · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .phone-frame { width: 375px; max-width: none; flex: none; margin: 0; }
+  .phone-frame .phone { zoom: 1; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="phone-frame">
+<div class="phone" aria-hidden="true">
+  <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+    <div class="app">
+      <div class="scroll">
+        <div class="sub-head">
+          <span class="circle-btn quiet"><i class="fa-solid fa-chevron-left"></i></span>
+          <span class="t-headline ellipsis">{{app_expense_categories}}</span>
+          <span class="circle-btn"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-utensils"></i></span><span class="name t-title-s ellipsis">{{cat_food_drink}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-cart-shopping"></i></span><span class="name t-title-s ellipsis">{{cat_groceries}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:3"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-shop"></i></span><span class="name t-title-s ellipsis">{{cat_supermarket}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:4"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-box"></i></span><span class="name t-title-s ellipsis">{{cat_essentials}}</span><span class="add"></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-plate-wheat"></i></span><span class="name t-title-s ellipsis">{{cat_restaurants}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-house"></i></span><span class="name t-title-s ellipsis">{{cat_housing}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-bolt"></i></span><span class="name t-title-s ellipsis">{{cat_utilities}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-hammer"></i></span><span class="name t-title-s ellipsis">{{cat_home_maintenance}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-wifi"></i></span><span class="name t-title-s ellipsis">{{cat_internet}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-bus"></i></span><span class="name t-title-s ellipsis">{{cat_transport}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-train-subway"></i></span><span class="name t-title-s ellipsis">{{cat_public_transit}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-gas-pump"></i></span><span class="name t-title-s ellipsis">{{cat_fuel}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-bag-shopping"></i></span><span class="name t-title-s ellipsis">{{cat_shopping}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-shirt"></i></span><span class="name t-title-s ellipsis">{{cat_clothing}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-heart-pulse"></i></span><span class="name t-title-s ellipsis">{{cat_health}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-pills"></i></span><span class="name t-title-s ellipsis">{{cat_pharmacy}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-shield"></i></span><span class="name t-title-s ellipsis">{{cat_insurance}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:1"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"><i class="fa-solid fa-chevron-down"></i></span><span class="tile"><i class="fa-solid fa-film"></i></span><span class="name t-title-s ellipsis">{{cat_entertainment}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="tree-row" style="--depth:2"><span class="grip"><i class="fa-solid fa-grip-vertical"></i></span><span class="chev"></span><span class="tile"><i class="fa-solid fa-tv"></i></span><span class="name t-title-s ellipsis">{{cat_subscriptions}}</span><span class="add"><i class="fa-solid fa-plus"></i></span></div>
+        <div class="info-note"><span class="icon"><i class="fa-solid fa-circle-info"></i></span><span class="t-meta">{{app_depth_note}}</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- /screen -->
+</body>
+</html>

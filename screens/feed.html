@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Transactions feed · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .phone-frame { width: 375px; max-width: none; flex: none; margin: 0; }
+  .phone-frame .phone { zoom: 1; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="phone-frame">
+<div class="phone" aria-hidden="true">
+  <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+    <div class="app">
+      <div class="scroll">
+        <div class="top-head">
+          <span class="balance t-headline tnum">≈ 6 518<span class="fr">.96</span> $</span>
+          <span class="circle-btn"><i class="fa-solid fa-inbox"></i><span class="capture-dot"></span></span>
+          <span class="circle-btn"><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+        <div class="upcoming t-label-m"><i class="fa-solid fa-chevron-up"></i>{{app_upcoming}}</div>
+        <div class="day-head t-title-l">{{app_today}}</div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-utensils"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_food_drink}}</span><span class="amount t-title-s tnum">−4<span class="fr">.60</span> $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_main_card}} · USD</span><span class="t-meta tnum">{{time_1232}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">{{notif_bank_merchant}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-message"></i><span class="grow t-meta ellipsis">{{note_lunch}}</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-right-left"></i></span>
+          <div class="body">
+            <div class="tx-line lead"><i class="fa-solid fa-vault"></i><span class="grow t-title-s ellipsis">{{acct_savings}} · EUR</span><span class="amount t-title-s tnum">462<span class="fr">.96</span> €</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-title-s muted ellipsis">{{acct_main_card}} · USD</span><span class="amount t-title-s tnum muted">−500 $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-message"></i><span class="grow t-meta ellipsis">{{note_transfer}}</span><span class="t-meta tnum">{{time_1100}}</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-code"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_freelance}}</span><span class="amount t-title-s tnum pos">+350 $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_main_card}} · USD</span><span class="t-meta tnum">{{time_1015}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Amazon</span></div>
+            <div class="tx-line"><i class="fa-solid fa-hashtag"></i><span class="grow t-meta ellipsis">{{tag_business}}</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-plate-wheat"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_restaurants}}</span><span class="amount t-title-s tnum">−18<span class="fr">.90</span> $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_main_card}} · USD</span><span class="t-meta tnum">{{time_0847}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">{{place_puzata}}</span></div>
+          </div>
+        </div>
+        <div class="day-head t-title-l">{{app_yesterday}}</div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-bus"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_transport}}</span><span class="amount t-title-s tnum">−20 $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_main_card}} · USD</span><span class="t-meta tnum">{{time_1850}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">{{place_transit}}</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-cart-shopping"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_groceries}}</span><span class="amount t-title-s tnum">−62<span class="fr">.15</span> $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_main_card}} · USD</span><span class="t-meta tnum">{{time_1612}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Walmart</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-gas-pump"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_fuel}}</span><span class="amount t-title-s tnum">−45 $</span></div>
+            <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">{{acct_credit_card}} · USD</span><span class="t-meta tnum">{{time_1330}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Shell</span></div>
+          </div>
+        </div>
+        <div class="feed-row">
+          <span class="tile"><i class="fa-solid fa-percent"></i></span>
+          <div class="body">
+            <div class="tx-line"><span class="grow t-title-s ellipsis">{{cat_dividends}}</span><span class="amount t-title-s tnum pos">+120 €</span></div>
+            <div class="tx-line"><i class="fa-solid fa-vault"></i><span class="grow t-meta ellipsis">{{acct_savings}} · EUR</span><span class="t-meta tnum">{{time_0900}}</span></div>
+            <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Vanguard</span></div>
+          </div>
+        </div>
+      </div>
+      <span class="fab"><i class="fa-solid fa-plus"></i></span>
+      <div class="tabbar"><i class="fa-solid fa-list on"></i><i class="fa-solid fa-wallet"></i><i class="fa-solid fa-chart-column"></i><i class="fa-solid fa-gear"></i></div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- /screen -->
+</body>
+</html>

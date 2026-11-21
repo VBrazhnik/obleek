@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>obleek notification · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/android-notif.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .anotif { width: 360px; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="anotif">
+  <div class="anotif-card">
+    <div class="anotif-main">
+      <span class="anotif-tile round" aria-hidden="true"><svg viewBox="0 0 512 512" fill="currentColor"><path d="M256 114C351.545 114 429 214.792 429 293.477C429 372.161 351.545 398.941 256 398.941C160.455 398.941 83.0002 372.161 83 293.477C83 214.792 160.455 114 256 114ZM193.09 215.765C171.12 215.765 153.309 238.545 153.309 266.646C153.309 294.748 171.12 317.529 193.09 317.529C215.06 317.529 232.87 294.748 232.87 266.646C232.87 238.545 215.06 215.765 193.09 215.765ZM320.758 215.765C298.788 215.765 280.978 238.545 280.978 266.646C280.978 294.748 298.788 317.529 320.758 317.529C342.728 317.529 360.539 294.748 360.539 266.646C360.539 238.545 342.728 215.765 320.758 215.765Z"/></svg></span>
+      <div class="anotif-text">
+        <div class="anotif-head">obleek  •  {{notif_now}}</div>
+        <div class="anotif-title">−4.60 $ · {{notif_bank_merchant}}</div>
+        <div class="anotif-body">{{cat_food_drink}} ✦ · {{acct_main_card}} ✦</div>
+      </div>
+      <span class="anotif-tile" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+    </div>
+    <div class="anotif-actions" aria-hidden="true"><span>{{app_notif_confirm}}</span><span>{{app_notif_open}}</span><span>{{app_notif_dismiss}}</span></div>
+  </div>
+</div>
+<!-- /screen -->
+<script>
+  // Preview only: widen the card until no action label is cut short (bg needs it).
+  for (const card of document.querySelectorAll(".anotif")) {
+    const pills = card.querySelectorAll(".anotif-actions span");
+    for (let w = 360; w <= 560; w += 2) {
+      card.style.width = w + "px";
+      const fits = [...pills].every((p) => {
+        const range = document.createRange();
+        range.selectNodeContents(p);
+        // 8 px padding each side, and 4 px of slack: rendering at 2x can still ellipsize a hairline fit
+        return range.getBoundingClientRect().width <= p.clientWidth - 16 - 4;
+      });
+      if (fits) break;
+    }
+  }
+</script>
+</body>
+</html>

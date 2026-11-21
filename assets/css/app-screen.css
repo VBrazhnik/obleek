@@ -1,0 +1,380 @@
+/*
+  App screens inside the landing's phone mockups (screens/*.html).
+
+  Everything under .app is laid out in the app's own dp, 1 CSS px = 1 dp, at the width of a
+  432 dp phone, and .app is zoomed to fit the 351 px screen of .phone. Sizes, text styles and
+  colour tokens are the Compose ones (ui/theme, ui/component) in the dark theme.
+*/
+
+.app {
+  position: absolute;
+  /* .phone-inner is 351 x 756 with a 46 px .statusbar (app-mock.css). The zoom scales this
+     element's own top and height too, so both are given in the zoomed space. */
+  --zoom: 0.8125; /* 351 / 432 */
+  top: calc(46px / var(--zoom));
+  left: 0;
+  width: 432px;
+  height: calc((756px - 46px) / var(--zoom));
+  zoom: 0.8125;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  text-align: left;
+  -webkit-font-smoothing: antialiased;
+}
+.app * { box-sizing: border-box; }
+/* Content scrolls under the floating chrome, as in the app, with the scrollbar hidden.
+   The bottom padding is the app's clearance for the tab bar and what floats above it. */
+.app .scroll {
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding-bottom: 148px;
+}
+.app .scroll::-webkit-scrollbar { display: none; }
+.app .tnum { font-variant-numeric: tabular-nums; }
+.app .fr { font-size: 0.85em; }
+.app .neg { color: var(--expense); }
+.app .pos { color: var(--income); }
+.app .muted { color: var(--muted); }
+.app svg { display: block; }
+
+/* Text styles (ui/theme/Type.kt). */
+.app .t-headline { font-size: 21px; line-height: 26px; font-weight: 700; }
+.app .t-title-l { font-size: 19px; line-height: 24px; font-weight: 700; }
+.app .t-title-s { font-size: 17px; line-height: 22px; font-weight: 500; }
+.app .t-label-l { font-size: 17px; line-height: 22px; font-weight: 600; }
+.app .t-label-m { font-size: 15px; line-height: 20px; font-weight: 600; }
+.app .t-meta { font-size: 15px; line-height: 20px; font-weight: 400; color: var(--muted); }
+.app .ellipsis { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* Circle buttons (CircleIconButton): 41 dp, 17 dp glyph. */
+.app .circle-btn {
+  flex: none;
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  background: var(--accent);
+  color: var(--surface);
+  position: relative;
+}
+.app .circle-btn.quiet { background: var(--surface); color: var(--ink); }
+
+/* Icon tiles (IconTile): 41 dp, radius 12, 17 dp glyph. */
+.app .tile {
+  flex: none;
+  width: 41px;
+  height: 41px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+}
+.app .tile.big-glyph { font-size: 21px; }
+.app .tile.letter { font-size: 17px; line-height: 22px; font-weight: 600; }
+
+/* Top-level header: balance and circle buttons. */
+.app .top-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+}
+.app .top-head .balance { flex: 1; }
+
+/* Floating chrome: tab bar and, above it, a page switcher. */
+.app .tabbar {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 17px;
+  height: 60px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  color: var(--muted);
+  z-index: 3;
+}
+.app .tabbar i { flex: 1; text-align: center; }
+.app .tabbar .on { color: var(--accent-strong); }
+
+.app .fab {
+  position: absolute;
+  right: 16px;
+  bottom: 88px;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--paper);
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  z-index: 3;
+}
+
+.app .page-switch {
+  position: absolute;
+  left: 50%;
+  bottom: 88px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2px;
+  z-index: 3;
+}
+.app .page-switch span {
+  position: relative;
+  min-width: 100px;
+  height: 40px;
+  padding: 0 25px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--glass-bg);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.app .page-switch span:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: 8px;
+  width: 2px;
+  height: 24px;
+  background: var(--glass-bg);
+}
+.app .page-switch span.on { background: var(--accent); color: var(--surface); }
+
+/* Accounts tab (AccountsScreen, AccountRow). */
+.app .group-head {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 14px 8px 4px 16px;
+}
+.app .group-head.first { padding-top: 0; }
+.app .group-head .t-title-l { flex: 1; padding-right: 8px; }
+.app .group-head .section-btn {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  color: var(--muted);
+}
+.app .group-head .total { margin-right: 8px; color: var(--muted); }
+
+.app .rows { display: flex; flex-direction: column; gap: 2px; }
+.app .acct-row {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 9px 16px;
+  min-height: 64px;
+}
+.app .acct-row .text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.app .acct-row .amount { flex: none; }
+
+.app .manage-btn {
+  display: flex;
+  justify-content: center;
+  padding-top: 14px;
+}
+.app .manage-btn span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  color: var(--muted);
+}
+.app .manage-btn i { font-size: 14px; }
+
+/* Category tree (CategoryTreeScreen). */
+.app .sub-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+.app .sub-head .t-headline { flex: 1; }
+.app .tree-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 5px 8px calc(16px + 21px * (var(--depth) - 1));
+  min-height: 57px;
+}
+.app .tree-row .grip { flex: none; width: 15px; font-size: 15px; color: var(--muted); text-align: center; }
+.app .tree-row .chev {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  color: var(--muted);
+}
+.app .tree-row .name { flex: 1; }
+.app .tree-row .add {
+  flex: none;
+  width: 41px;
+  height: 41px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  color: var(--muted);
+}
+.app .info-note {
+  display: flex;
+  gap: 14px;
+  padding: 12px 16px;
+}
+.app .info-note .icon {
+  flex: none;
+  width: 41px;
+  padding-top: 2.5px;
+  text-align: center;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* Transactions feed (TransactionsScreen, TransactionRow, DayHeader). */
+.app .capture-dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--expense);
+  border: 2px solid var(--paper);
+}
+.app .upcoming {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  color: var(--muted);
+}
+.app .upcoming i { font-size: 13px; }
+.app .day-head { padding: 7px 16px 10px; }
+.app .feed-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 16px;
+}
+.app .feed-row .body { flex: 1; min-width: 0; }
+.app .tx-line { display: flex; align-items: center; gap: 8px; }
+.app .tx-line + .tx-line { padding-top: 4px; }
+.app .tx-line .grow { flex: 1; }
+.app .tx-line > i { flex: none; width: 13px; font-size: 13px; text-align: center; color: var(--muted); }
+.app .tx-line.lead > i { color: var(--ink); }
+.app .tx-line .amount { flex: none; font-weight: 600; }
+
+/* Analytics (AnalyticsScreen, HeatGrid, CategoryBar). */
+.app .period-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px 0;
+}
+.app .period-head .circle-btn { background: var(--surface); color: var(--ink); }
+.app .period-head .circle-btn.off { background: color-mix(in srgb, var(--surface) 35%, transparent); color: color-mix(in srgb, var(--ink) 35%, transparent); }
+.app .period-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px;
+  font-size: 19px;
+  line-height: 24px;
+  font-weight: 700;
+}
+.app .period-title i { font-size: 13px; color: var(--muted); }
+.app .filter-chip {
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+.app .filter-chip span {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.app .filter-chip i { font-size: 12px; }
+.app .hero-total { padding: 14px 16px 0; text-align: center; }
+.app .hero-total .amount { font-size: 29px; line-height: 36px; font-weight: 700; }
+.app .hero-total .t-meta { padding-top: 10px; }
+.app .an-title { padding: 24px 16px 10px; font-size: 19px; line-height: 24px; font-weight: 700; }
+.app .an-caption { padding: 0 16px 4px; }
+.app .weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 0 16px 4px;
+  font-size: 13px;
+  line-height: 17px;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: center;
+}
+.app .heat {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  padding: 0 16px;
+}
+.app .heat > span {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: var(--surface-2);
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+.app .heat > .heat-day-blank { background: color-mix(in srgb, var(--surface-2) 50%, transparent); }
+.app .heat > .dark { color: var(--paper); }
+.app .heat-prompt { padding: 12px 16px 0; text-align: center; font-size: 15px; line-height: 21px; color: var(--muted); }
+.app .cat-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 9px 16px;
+}
+.app .cat-row .body { flex: 1; min-width: 0; }
+.app .cat-row .line1 { display: flex; align-items: center; }
+.app .cat-row .line1 .name { display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; }
+.app .cat-row .line1 .name i { font-size: 12px; color: var(--muted); }
+.app .cat-row .line1 .amount { padding-left: 8px; font-weight: 600; }
+.app .cat-row .line2 { display: flex; padding-top: 3px; }
+.app .cat-row .line2 .share { flex: 1; }
+.app .cat-row .change { display: flex; align-items: center; gap: 3px; font-weight: 500; }
+.app .cat-row .change i { font-size: 11px; }
+.app .cat-bar {
+  margin-top: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.app .cat-bar span { display: block; height: 8px; border-radius: 999px; background: var(--accent); }

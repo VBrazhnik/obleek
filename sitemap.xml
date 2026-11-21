@@ -6,13 +6,40 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/bg/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -21,13 +48,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -36,13 +69,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -51,13 +90,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -66,13 +111,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -81,13 +132,61 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/kk/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/nl/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -96,13 +195,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -111,13 +216,82 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/ro/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/sk/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+  </url>
+  <url>
+    <loc>https://vbrazhnik.github.io/obleek/tr/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>
@@ -126,13 +300,19 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+    <xhtml:link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
     <xhtml:link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+    <xhtml:link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+    <xhtml:link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+    <xhtml:link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
   </url>

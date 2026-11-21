@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Accounts · obleek screen</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<style>
+  body { display: flex; justify-content: center; padding: 32px 16px; }
+  .phone-frame { width: 375px; max-width: none; flex: none; margin: 0; }
+  .phone-frame .phone { zoom: 1; }
+</style>
+</head>
+<body>
+<!-- screen -->
+<div class="phone-frame">
+<div class="phone" aria-hidden="true">
+  <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+    <div class="app">
+      <div class="scroll">
+        <div class="top-head">
+          <span class="balance t-headline tnum">≈ 6 518<span class="fr">.96</span> $</span>
+          <span class="circle-btn"><i class="fa-solid fa-chart-pie"></i></span>
+          <span class="circle-btn"><i class="fa-solid fa-plus"></i></span>
+        </div>
+        <div class="group-head first"><span class="t-title-l ellipsis">{{app_group_cards}}</span><span class="section-btn"><i class="fa-solid fa-sort"></i></span></div>
+        <div class="rows">
+          <div class="acct-row">
+            <span class="tile big-glyph"><i class="fa-solid fa-wallet"></i></span>
+            <span class="text"><span class="t-title-s ellipsis">{{acct_cash}}</span><span class="t-meta ellipsis">{{acct_type_cash}} · USD</span></span>
+            <span class="amount t-label-l tnum">27<span class="fr">.65</span> $</span>
+          </div>
+          <div class="acct-row">
+            <span class="tile big-glyph"><i class="fa-solid fa-credit-card"></i></span>
+            <span class="text"><span class="t-title-s ellipsis">{{acct_main_card}}</span><span class="t-meta ellipsis">{{acct_type_debit}} · USD</span></span>
+            <span class="amount t-label-l tnum">2 324<span class="fr">.01</span> $</span>
+          </div>
+          <div class="acct-row">
+            <span class="tile big-glyph"><i class="fa-solid fa-credit-card"></i></span>
+            <span class="text"><span class="t-title-s ellipsis">{{acct_credit_card}}</span><span class="t-meta ellipsis">{{acct_type_credit}} · USD</span></span>
+            <span class="amount t-label-l tnum">38<span class="fr">.70</span> $</span>
+          </div>
+        </div>
+        <div class="group-head"><span class="t-title-l ellipsis">{{app_group_savings}}</span><span class="section-btn"><i class="fa-solid fa-sort"></i></span></div>
+        <div class="rows">
+          <div class="acct-row">
+            <span class="tile big-glyph"><i class="fa-solid fa-vault"></i></span>
+            <span class="text"><span class="t-title-s ellipsis">{{acct_savings}}</span><span class="t-meta ellipsis">{{acct_type_deposit}} · EUR</span></span>
+            <span class="amount t-label-l tnum">3 632<span class="fr">.96</span> €</span>
+          </div>
+        </div>
+        <div class="manage-btn"><span class="t-label-l"><i class="fa-solid fa-gear"></i>{{app_manage_groups}}</span></div>
+      </div>
+      <div class="page-switch"><span class="on">{{tab_accounts}}</span><span>{{app_group_debts}}</span></div>
+      <div class="tabbar"><i class="fa-solid fa-list"></i><i class="fa-solid fa-wallet on"></i><i class="fa-solid fa-chart-column"></i><i class="fa-solid fa-gear"></i></div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- /screen -->
+</body>
+</html>
