@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>obleek: pencatat pengeluaran yang mendeteksi pembayaran Anda</title>
+<meta name="description" content="obleek mengubah notifikasi pembayaran dari bank Anda menjadi transaksi: cukup ketuk untuk mengonfirmasi, tanpa mengetik. Pengeluaran, pemasukan, transfer, dan utang dalam satu aplikasi." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#121212" />
+<link rel="canonical" href="https://vbrazhnik.github.io/obleek/id/" />
+
+<link rel="alternate" hreflang="en" href="https://vbrazhnik.github.io/obleek/" />
+<link rel="alternate" hreflang="bg" href="https://vbrazhnik.github.io/obleek/bg/" />
+<link rel="alternate" hreflang="cs" href="https://vbrazhnik.github.io/obleek/cs/" />
+<link rel="alternate" hreflang="de" href="https://vbrazhnik.github.io/obleek/de/" />
+<link rel="alternate" hreflang="es" href="https://vbrazhnik.github.io/obleek/es/" />
+<link rel="alternate" hreflang="fr" href="https://vbrazhnik.github.io/obleek/fr/" />
+<link rel="alternate" hreflang="id" href="https://vbrazhnik.github.io/obleek/id/" />
+<link rel="alternate" hreflang="it" href="https://vbrazhnik.github.io/obleek/it/" />
+<link rel="alternate" hreflang="kk" href="https://vbrazhnik.github.io/obleek/kk/" />
+<link rel="alternate" hreflang="nl" href="https://vbrazhnik.github.io/obleek/nl/" />
+<link rel="alternate" hreflang="pl" href="https://vbrazhnik.github.io/obleek/pl/" />
+<link rel="alternate" hreflang="pt" href="https://vbrazhnik.github.io/obleek/pt/" />
+<link rel="alternate" hreflang="ro" href="https://vbrazhnik.github.io/obleek/ro/" />
+<link rel="alternate" hreflang="sk" href="https://vbrazhnik.github.io/obleek/sk/" />
+<link rel="alternate" hreflang="sr" href="https://vbrazhnik.github.io/obleek/sr/" />
+<link rel="alternate" hreflang="tr" href="https://vbrazhnik.github.io/obleek/tr/" />
+<link rel="alternate" hreflang="uk" href="https://vbrazhnik.github.io/obleek/uk/" />
+<link rel="alternate" hreflang="x-default" href="https://vbrazhnik.github.io/obleek/" />
+
+<link rel="icon" type="image/svg+xml" href="../assets/img/icon-source.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png" />
+
+<link rel="preload" href="../assets/fonts/rubik.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="../assets/css/style.css" />
+<link rel="stylesheet" href="../assets/css/app-mock.css" />
+<link rel="stylesheet" href="../assets/css/app-screen.css" />
+<link rel="stylesheet" href="../assets/css/android-notif.css" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="obleek" />
+<meta property="og:title" content="obleek: pencatat pengeluaran yang mendeteksi pembayaran Anda" />
+<meta property="og:description" content="obleek mengubah notifikasi pembayaran dari bank Anda menjadi transaksi: cukup ketuk untuk mengonfirmasi, tanpa mengetik." />
+<meta property="og:url" content="https://vbrazhnik.github.io/obleek/id/" />
+<meta property="og:image" content="https://vbrazhnik.github.io/obleek/assets/img/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="id_ID" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="obleek: pencatat pengeluaran yang mendeteksi pembayaran Anda" />
+<meta name="twitter:description" content="Mendeteksi pembayaran dari notifikasi bank. Anggaran, utang, 160+ mata uang." />
+<meta name="twitter:image" content="https://vbrazhnik.github.io/obleek/assets/img/og-image.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "obleek",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Android",
+  "description": "obleek mengubah notifikasi pembayaran dari bank Anda menjadi transaksi: cukup ketuk untuk mengonfirmasi, tanpa mengetik. Pengeluaran, pemasukan, transfer, dan utang dalam satu aplikasi. Daftar transaksi dikelompokkan per hari, dan riwayat setiap akun menunjukkan saldo setelah tiap catatan.",
+  "url": "https://vbrazhnik.github.io/obleek/id/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.vbrazhnik.obleek"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Langsung ke konten</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 512 512"><g transform="translate(256 256) scale(1.4) translate(-256 -256)" fill="currentColor"><path d="M256 114C351.545 114 429 214.792 429 293.477C429 372.161 351.545 398.941 256 398.941C160.455 398.941 83.0002 372.161 83 293.477C83 214.792 160.455 114 256 114ZM193.09 215.765C171.12 215.765 153.309 238.545 153.309 266.646C153.309 294.748 171.12 317.529 193.09 317.529C215.06 317.529 232.87 294.748 232.87 266.646C232.87 238.545 215.06 215.765 193.09 215.765ZM320.758 215.765C298.788 215.765 280.978 238.545 280.978 266.646C280.978 294.748 298.788 317.529 320.758 317.529C342.728 317.529 360.539 294.748 360.539 266.646C360.539 238.545 342.728 215.765 320.758 215.765Z"/></g></svg>
+      </span>
+      obleek
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <details class="lang-switch">
+        <summary class="lang-switch-btn" aria-label="Bahasa">
+          <span>ID</span>
+        </summary>
+        <ul class="lang-switch-menu">
+          <li><a href="../">English</a></li>
+          <li><a href="../bg/">Български</a></li>
+          <li><a href="../cs/">Čeština</a></li>
+          <li><a href="../de/">Deutsch</a></li>
+          <li><a href="../es/">Español</a></li>
+          <li><a href="../fr/">Français</a></li>
+          <li><a href="../id/" aria-current="true">Bahasa Indonesia</a></li>
+          <li><a href="../it/">Italiano</a></li>
+          <li><a href="../kk/">Қазақша</a></li>
+          <li><a href="../nl/">Nederlands</a></li>
+          <li><a href="../pl/">Polski</a></li>
+          <li><a href="../pt/">Português</a></li>
+          <li><a href="../ro/">Română</a></li>
+          <li><a href="../sk/">Slovenčina</a></li>
+          <li><a href="../sr/">Српски</a></li>
+          <li><a href="../tr/">Türkçe</a></li>
+          <li><a href="../uk/">Українська</a></li>
+        </ul>
+      </details>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.vbrazhnik.obleek&amp;hl=id-ID" rel="noopener">
+        <i class="fa-brands fa-google-play" aria-hidden="true"></i>
+        <span class="btn-label">Dapatkan di Google Play</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-copy">
+        <img class="hero-mascot" src="../assets/img/mascot-coin.svg" alt="" width="1446" height="2221" />
+        <h1>Catat pengeluaran tanpa mengetik.</h1>
+        <p class="lede">obleek mengubah notifikasi pembayaran dari bank Anda menjadi transaksi: cukup ketuk untuk mengonfirmasi, tanpa mengetik.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.vbrazhnik.obleek&amp;hl=id-ID" rel="noopener">
+            <i class="fa-brands fa-google-play" aria-hidden="true"></i>
+            Dapatkan di Google Play
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-stage">
+        <div class="hero-phone">
+        <div class="hero-notif">
+          <div class="anotif">
+            <div class="anotif-card">
+              <div class="anotif-main">
+                <span class="anotif-tile round" aria-hidden="true"><svg viewBox="0 0 512 512" fill="currentColor"><path d="M256 114C351.545 114 429 214.792 429 293.477C429 372.161 351.545 398.941 256 398.941C160.455 398.941 83.0002 372.161 83 293.477C83 214.792 160.455 114 256 114ZM193.09 215.765C171.12 215.765 153.309 238.545 153.309 266.646C153.309 294.748 171.12 317.529 193.09 317.529C215.06 317.529 232.87 294.748 232.87 266.646C232.87 238.545 215.06 215.765 193.09 215.765ZM320.758 215.765C298.788 215.765 280.978 238.545 280.978 266.646C280.978 294.748 298.788 317.529 320.758 317.529C342.728 317.529 360.539 294.748 360.539 266.646C360.539 238.545 342.728 215.765 320.758 215.765Z"/></svg></span>
+                <div class="anotif-text">
+                  <div class="anotif-head">obleek  •  sekarang</div>
+                  <div class="anotif-title">−4.60 $ · McDonald’s</div>
+                  <div class="anotif-body">Makanan dan minuman ✦ · Kartu utama ✦</div>
+                </div>
+                <span class="anotif-tile" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+              </div>
+              <div class="anotif-actions" aria-hidden="true"><span>Konfirmasi</span><span>Buka</span><span>Abaikan</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-frame">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-inner">
+            <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+            <div class="app">
+              <div class="scroll">
+                <div class="top-head">
+                  <span class="balance t-headline tnum">≈ 6 518<span class="fr">.96</span> $</span>
+                  <span class="circle-btn"><i class="fa-solid fa-inbox"></i><span class="capture-dot"></span></span>
+                  <span class="circle-btn"><i class="fa-solid fa-magnifying-glass"></i></span>
+                </div>
+                <div class="upcoming t-label-m"><i class="fa-solid fa-chevron-up"></i>Mendatang</div>
+                <div class="day-head t-title-l">Hari ini</div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-utensils"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Makanan dan minuman</span><span class="amount t-title-s tnum">−4<span class="fr">.60</span> $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu utama · USD</span><span class="t-meta tnum">12.32</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">McDonald’s</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-message"></i><span class="grow t-meta ellipsis">Makan siang dengan tim</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-right-left"></i></span>
+                  <div class="body">
+                    <div class="tx-line lead"><i class="fa-solid fa-vault"></i><span class="grow t-title-s ellipsis">Tabungan · EUR</span><span class="amount t-title-s tnum">462<span class="fr">.96</span> €</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-title-s muted ellipsis">Kartu utama · USD</span><span class="amount t-title-s tnum muted">−500 $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-message"></i><span class="grow t-meta ellipsis">Sisihkan uang ke tabungan</span><span class="t-meta tnum">11.00</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-code"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Freelance</span><span class="amount t-title-s tnum pos">+350 $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu utama · USD</span><span class="t-meta tnum">10.15</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Amazon</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-hashtag"></i><span class="grow t-meta ellipsis">Kerja</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-plate-wheat"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Restoran</span><span class="amount t-title-s tnum">−18<span class="fr">.90</span> $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu utama · USD</span><span class="t-meta tnum">08.47</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Puzata Hata</span></div>
+                  </div>
+                </div>
+                <div class="day-head t-title-l">Kemarin</div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-bus"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Transportasi</span><span class="amount t-title-s tnum">−20 $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu utama · USD</span><span class="t-meta tnum">18.50</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Transportasi umum</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-cart-shopping"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Belanja dapur</span><span class="amount t-title-s tnum">−62<span class="fr">.15</span> $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu utama · USD</span><span class="t-meta tnum">16.12</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Walmart</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-gas-pump"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Bensin</span><span class="amount t-title-s tnum">−45 $</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-credit-card"></i><span class="grow t-meta ellipsis">Kartu kredit · USD</span><span class="t-meta tnum">13.30</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Shell</span></div>
+                  </div>
+                </div>
+                <div class="feed-row">
+                  <span class="tile"><i class="fa-solid fa-percent"></i></span>
+                  <div class="body">
+                    <div class="tx-line"><span class="grow t-title-s ellipsis">Dividen</span><span class="amount t-title-s tnum pos">+120 €</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-vault"></i><span class="grow t-meta ellipsis">Tabungan · EUR</span><span class="t-meta tnum">09.00</span></div>
+                    <div class="tx-line"><i class="fa-solid fa-location-dot"></i><span class="grow t-meta ellipsis">Vanguard</span></div>
+                  </div>
+                </div>
+              </div>
+              <span class="fab"><i class="fa-solid fa-plus"></i></span>
+              <div class="tabbar"><i class="fa-solid fa-list on"></i><i class="fa-solid fa-wallet"></i><i class="fa-solid fa-chart-column"></i><i class="fa-solid fa-gear"></i></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow" id="detection">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Deteksi transaksi otomatis.</h2>
+        <p>Aktifkan deteksi transaksi dan pilih aplikasi bank yang boleh dipantau obleek. obleek mengambil jumlah, mata uang, nama toko, dan empat digit terakhir kartu. Anda menerima notifikasi, mengetuknya, memeriksa detail, lalu menyimpan.</p>
+      </div>
+      <p class="flow-note"><i class="fa-solid fa-building-columns" aria-hidden="true"></i>obleek sudah mengenal format notifikasi dari 80+ aplikasi bank dan pembayaran.</p>
+
+      <div class="flow-grid">
+        <ol class="flow-steps">
+          <li class="flow-step">
+            <div class="flow-step-head">
+              <span class="flow-step-num" aria-hidden="true">1</span>
+              <span class="flow-step-label">Bank Anda mengirim notifikasi</span>
+            </div>
+            <div class="anotif">
+              <div class="anotif-card">
+                <div class="anotif-main">
+                  <span class="anotif-tile round" aria-hidden="true"><i class="fa-solid fa-building-columns"></i></span>
+                  <div class="anotif-text">
+                    <div class="anotif-head">Bank Anda  •  sekarang</div>
+                    <div class="anotif-title">McDonald’s</div>
+                    <div class="anotif-body">USD4.60 dengan kartu ••1234</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="flow-step">
+            <div class="flow-step-head">
+              <span class="flow-step-num" aria-hidden="true">2</span>
+              <span class="flow-step-label">obleek mendeteksi pembayaran</span>
+            </div>
+            <div class="anotif">
+              <div class="anotif-card">
+                <div class="anotif-main">
+                  <span class="anotif-tile round" aria-hidden="true"><svg viewBox="0 0 512 512" fill="currentColor"><path d="M256 114C351.545 114 429 214.792 429 293.477C429 372.161 351.545 398.941 256 398.941C160.455 398.941 83.0002 372.161 83 293.477C83 214.792 160.455 114 256 114ZM193.09 215.765C171.12 215.765 153.309 238.545 153.309 266.646C153.309 294.748 171.12 317.529 193.09 317.529C215.06 317.529 232.87 294.748 232.87 266.646C232.87 238.545 215.06 215.765 193.09 215.765ZM320.758 215.765C298.788 215.765 280.978 238.545 280.978 266.646C280.978 294.748 298.788 317.529 320.758 317.529C342.728 317.529 360.539 294.748 360.539 266.646C360.539 238.545 342.728 215.765 320.758 215.765Z"/></svg></span>
+                  <div class="anotif-text">
+                    <div class="anotif-head">obleek  •  sekarang</div>
+                    <div class="anotif-title">−4.60 $ · McDonald’s</div>
+                    <div class="anotif-body">Makanan dan minuman ✦ · Kartu utama ✦</div>
+                  </div>
+                  <span class="anotif-tile" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+                </div>
+                <div class="anotif-actions" aria-hidden="true"><span>Konfirmasi</span><span>Buka</span><span>Abaikan</span></div>
+              </div>
+            </div>
+          </li>
+
+          <li class="flow-step">
+            <div class="flow-step-head">
+              <span class="flow-step-num" aria-hidden="true">3</span>
+              <span class="flow-step-label">Transaksi ditambahkan setelah Anda konfirmasi</span>
+            </div>
+            <div class="tx-card">
+              <div class="tx-row">
+                <span class="tx-icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+                <div class="tx-mid">
+                  <div class="name">Makanan dan minuman</div>
+                  <div class="tx-detail"><i class="fa-solid fa-credit-card" aria-hidden="true"></i>Kartu utama &#183; USD</div>
+                  <div class="tx-detail"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>McDonald’s</div>
+                </div>
+                <div class="tx-amt-wrap"><div class="tx-amt tabular">&minus;4.60 $</div><div class="tx-time">12.32</div></div>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <div class="flow-scatter" aria-hidden="true">
+          <span class="flow-tile" style="--x: 11.11%; --y: 21.43%; --s: 44; --r: -14deg"><i class="fa-solid fa-utensils"></i></span>
+          <span class="flow-tile" style="--x: 88.89%; --y: 26.79%; --s: 44; --r: 12deg"><i class="fa-solid fa-bus"></i></span>
+          <span class="flow-tile" style="--x: 92.59%; --y: 83.93%; --s: 40; --r: -10deg"><i class="fa-solid fa-film"></i></span>
+          <span class="flow-tile" style="--x: 12.96%; --y: 80.36%; --s: 40; --r: 9deg"><i class="fa-solid fa-gift"></i></span>
+          <span class="flow-tile" style="--x: 33.33%; --y: 10.71%; --s: 30; --r: 12deg"><i class="fa-solid fa-house"></i></span>
+          <span class="flow-tile" style="--x: 70.37%; --y: 12.5%; --s: 30; --r: -10deg"><i class="fa-solid fa-bag-shopping"></i></span>
+          <span class="flow-tile" style="--x: 79.63%; --y: 58.93%; --s: 30; --r: 8deg"><i class="fa-solid fa-heart-pulse"></i></span>
+          <span class="flow-tile" style="--x: 20.37%; --y: 53.57%; --s: 28; --r: -12deg"><i class="fa-solid fa-bag-shopping"></i></span>
+          <span class="flow-tile" style="--x: 3.7%; --y: 46.43%; --s: 24; --r: 16deg"><i class="fa-solid fa-film"></i></span>
+          <span class="flow-tile" style="--x: 51.85%; --y: 3.57%; --s: 22; --r: 6deg"><i class="fa-solid fa-gift"></i></span>
+          <span class="flow-tile" style="--x: 98.15%; --y: 48.21%; --s: 22; --r: -16deg"><i class="fa-solid fa-utensils"></i></span>
+          <span class="flow-tile" style="--x: 44.44%; --y: 94.64%; --s: 22; --r: -8deg"><i class="fa-solid fa-house"></i></span>
+          <img src="../assets/img/mascot-phone.svg" alt="" width="1495" height="2139" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Anda yang memilih apa yang dibaca obleek.</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-card-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
+          <h3>Diurai di perangkat Anda</h3>
+          <p>Notifikasi yang belum dikenal obleek diurai di perangkat, tidak pernah di server.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-card-icon"><i class="fa-solid fa-eye-slash" aria-hidden="true"></i></div>
+          <h3>Tetap di ponsel Anda</h3>
+          <p>Teks notifikasi tidak pernah keluar dari ponsel Anda.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-card-icon"><i class="fa-solid fa-toggle-off" aria-hidden="true"></i></div>
+          <h3>Nonaktif sampai Anda mengaktifkannya</h3>
+          <p>Fitur ini nonaktif sampai Anda mengaktifkannya, dan setiap aplikasi yang dipantau Anda pilih sendiri.</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-card-icon"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></div>
+          <h3>Tidak ada yang disimpan tanpa Anda</h3>
+          <p>Setiap pembayaran yang terdeteksi menunggu konfirmasi Anda sebelum menjadi transaksi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="features">
+
+  <section class="feature reverse">
+    <div class="wrap">
+      <div class="feature-copy">
+        <img class="feature-mascot" src="../assets/img/mascot-chart.svg" alt="" width="2166" height="2166" loading="lazy" />
+        <h2>Lihat ke mana uang Anda pergi.</h2>
+        <p>Setiap transaksi masuk ke satu daftar. Lihat uang yang masuk, yang keluar, dan ke mana perginya: per kategori, hari dalam seminggu, dan tempat.</p>
+        <ul class="feature-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pemasukan, pengeluaran, transfer, dan utang dalam satu daftar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Peta aktivitas harian dan rincian per kategori</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Hari dan tempat dengan pengeluaran terbesar</li>
+        </ul>
+      </div>
+      <div class="feature-visual">
+        <div class="phone-frame">
+        <div class="phone" aria-hidden="true">
+          <div class="phone-inner">
+            <div class="statusbar"><span>9:41</span><span><i class="fa-solid fa-signal"></i>&nbsp;&nbsp;<i class="fa-solid fa-wifi"></i>&nbsp;&nbsp;72%</span></div>
+            <div class="app">
+              <div class="scroll">
+                <div class="period-head">
+                  <span class="circle-btn"><i class="fa-solid fa-chevron-left"></i></span>
+                  <span class="period-title">Juli 2026<i class="fa-solid fa-chevron-down"></i></span>
+                  <span class="circle-btn off"><i class="fa-solid fa-chevron-right"></i></span>
+                </div>
+                <div class="filter-chip"><span><i class="fa-solid fa-plus"></i>Filter</span></div>
+                <div class="hero-total">
+                  <div class="amount tnum">−443<span class="fr">.89</span> $</div>
+                  <div class="t-meta tnum">22% lebih sedikit dari periode sebelumnya</div>
+                </div>
+                <div class="an-title">Kalender</div>
+                <div class="weekdays"><span>M</span><span>S</span><span>S</span><span>R</span><span>K</span><span>J</span><span>S</span></div>
+                <div class="heat"><span class="heat-day-blank" aria-hidden="true"></span><span class="heat-day-blank" aria-hidden="true"></span><span class="heat-day-blank" aria-hidden="true"></span><span>1</span><span>2</span><span style="background:color-mix(in srgb, var(--accent) 30%, transparent)">3</span><span style="background:color-mix(in srgb, var(--accent) 39%, transparent)">4</span><span>5</span><span style="background:color-mix(in srgb, var(--accent) 26%, transparent)">6</span><span>7</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 63%, transparent)">8</span><span style="background:color-mix(in srgb, var(--accent) 23%, transparent)">9</span><span style="background:color-mix(in srgb, var(--accent) 33%, transparent)">10</span><span>11</span><span>12</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 90%, transparent)">13</span><span style="background:color-mix(in srgb, var(--accent) 29%, transparent)">14</span><span style="background:color-mix(in srgb, var(--accent) 21%, transparent)">15</span><span>16</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 56%, transparent)">17</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 75%, transparent)">18</span><span>19</span><span style="background:color-mix(in srgb, var(--accent) 37%, transparent)">20</span><span style="background:color-mix(in srgb, var(--accent) 31%, transparent)">21</span><span>22</span><span>23</span><span class="dark" style="background:color-mix(in srgb, var(--accent) 53%, transparent)">24</span><span style="background:color-mix(in srgb, var(--accent) 32%, transparent)">25</span><span>26</span><span style="background:color-mix(in srgb, var(--accent) 39%, transparent)">27</span><span style="background:color-mix(in srgb, var(--accent) 26%, transparent)">28</span><span>29</span><span>30</span><span>31</span><span class="heat-day-blank" aria-hidden="true"></span></div>
+                <div class="heat-prompt">Ketuk hari untuk melihat aktivitasnya.</div>
+                <div class="an-title">Kategori</div>
+                <div class="an-caption t-meta">Perubahan dari periode sebelumnya</div>
+                <div class="cat-row">
+                  <span class="tile"><i class="fa-solid fa-bag-shopping"></i></span>
+                  <div class="body">
+                    <div class="line1"><span class="name t-title-s"><span class="ellipsis">Belanja</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−214<span class="fr">.19</span> $</span></div>
+                    <div class="line2"><span class="share t-meta tnum">48%</span></div>
+                    <div class="cat-bar"><span style="width:100%"></span></div>
+                  </div>
+                </div>
+                <div class="cat-row">
+                  <span class="tile"><i class="fa-solid fa-utensils"></i></span>
+                  <div class="body">
+                    <div class="line1"><span class="name t-title-s"><span class="ellipsis">Makanan dan minuman</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−85<span class="fr">.65</span> $</span></div>
+                    <div class="line2"><span class="share t-meta tnum">19%</span><span class="change t-meta tnum"><i class="fa-solid fa-arrow-down"></i>77%</span></div>
+                    <div class="cat-bar"><span style="width:39.99%"></span></div>
+                  </div>
+                </div>
+                <div class="cat-row">
+                  <span class="tile"><i class="fa-solid fa-bus"></i></span>
+                  <div class="body">
+                    <div class="line1"><span class="name t-title-s"><span class="ellipsis">Transportasi</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−67<span class="fr">.75</span> $</span></div>
+                    <div class="line2"><span class="share t-meta tnum">15%</span><span class="change t-meta tnum"><i class="fa-solid fa-arrow-down"></i>64%</span></div>
+                    <div class="cat-bar"><span style="width:31.63%"></span></div>
+                  </div>
+                </div>
+                <div class="cat-row">
+                  <span class="tile"><i class="fa-solid fa-house"></i></span>
+                  <div class="body">
+                    <div class="line1"><span class="name t-title-s"><span class="ellipsis">Tempat tinggal</span><i class="fa-solid fa-chevron-right"></i></span><span class="amount t-title-s tnum">−41<span class="fr">.30</span> $</span></div>
+                    <div class="line2"><span class="share t-meta tnum">9%</span></div>
+                    <div class="cat-bar"><span style="width:19.28%"></span></div>
+                  </div>
+                </div>
+                <div class="cat-row">
+                  <span class="tile"><i class="fa-solid fa-gift"></i></span>
+                  <div class="body">
+                    <div class="line1"><span class="name t-title-s"><span class="ellipsis">Hadiah</span></span><span class="amount t-title-s tnum">−35 $</span></div>
+                    <div class="line2"><span class="share t-meta tnum">8%</span></div>
+                    <div class="cat-bar"><span style="width:16.34%"></span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="page-switch"><span class="on">Pengeluaran</span><span>Pemasukan</span><span>Kekayaan</span></div>
+              <div class="tabbar"><i class="fa-solid fa-list"></i><i class="fa-solid fa-wallet"></i><i class="fa-solid fa-chart-column on"></i><i class="fa-solid fa-gear"></i></div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  </div>
+
+  <section class="highlights">
+    <svg class="band-wave" width="100%" height="30" aria-hidden="true" preserveAspectRatio="none">
+      <pattern id="band-scallop-light" width="100" height="30" patternUnits="userSpaceOnUse">
+        <path d="M 0,15 q 25,-13 50,0 q 25,13 50,0 L 100,30 L 0,30 Z" />
+      </pattern>
+      <rect width="100%" height="30" fill="url(#band-scallop-light)" />
+    </svg>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Fitur lain yang perlu Anda ketahui.</h2>
+      </div>
+      <ul class="unique-list">
+        <li class="unique-item">
+          <span class="unique-icon" aria-hidden="true"><i class="fa-solid fa-right-left"></i></span>
+          <div>
+            <h3>Transfer lintas mata uang</h3>
+            <p>Transfer bisa dilakukan antarakun dengan mata uang berbeda: kirim 1.000 USD dari satu akun dan terima 900 EUR di akun lain.</p>
+          </div>
+        </li>
+        <li class="unique-item">
+          <span class="unique-icon" aria-hidden="true"><i class="fa-solid fa-sitemap"></i></span>
+          <div>
+            <h3>Kategori hingga empat tingkat</h3>
+            <p>Buat subkategori bertingkat, beri setiap kategori ikon, lalu seret ke urutan yang Anda mau.</p>
+          </div>
+        </li>
+        <li class="unique-item">
+          <span class="unique-icon" aria-hidden="true"><i class="fa-solid fa-handshake"></i></span>
+          <div>
+            <h3>Utang per orang dan per mata uang</h3>
+            <p>Catat uang yang Anda pinjamkan dan yang Anda pinjam. Setiap orang memiliki saldo di tiap mata uang beserta seluruh riwayatnya.</p>
+          </div>
+        </li>
+      </ul>
+      <p class="unique-rest">Selebihnya seperti pencatat pengeluaran pada umumnya: pembayaran rutin, pencarian, tag, ekspor, kunci PIN, dan 17 bahasa.</p>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <svg class="band-wave" width="100%" height="30" aria-hidden="true" preserveAspectRatio="none">
+      <pattern id="band-scallop-dark" width="100" height="30" patternUnits="userSpaceOnUse">
+        <path d="M 0,15 q 25,-13 50,0 q 25,13 50,0 L 100,30 L 0,30 Z" />
+      </pattern>
+      <rect width="100%" height="30" fill="url(#band-scallop-dark)" />
+    </svg>
+    <div class="wrap">
+      <img class="cta-mascot" src="../assets/img/mascot-app.svg" alt="" width="1883" height="1834" loading="lazy" />
+      <h2>Coba obleek hari ini.</h2>
+      <p>Jelajahi dulu dengan data contoh, atau langsung mulai mencatat.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.vbrazhnik.obleek&amp;hl=id-ID" rel="noopener">
+          <i class="fa-brands fa-google-play" aria-hidden="true"></i>
+          Dapatkan di Google Play
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <svg class="band-wave" width="100%" height="30" aria-hidden="true" preserveAspectRatio="none">
+    <pattern id="band-scallop-foot" width="100" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 0,15 q 25,-13 50,0 q 25,13 50,0 L 100,30 L 0,30 Z" />
+    </pattern>
+    <rect width="100%" height="30" fill="url(#band-scallop-foot)" />
+  </svg>
+  <div class="wrap">
+    <ul class="social-links">
+      <li><a href="https://www.instagram.com/obleek.app/" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+      <li><a href="https://www.threads.com/@obleek.app" rel="me noopener" aria-label="Threads"><i class="fa-brands fa-threads" aria-hidden="true"></i></a></li>
+    </ul>
+    <p>© 2026 obleek</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var PHONE_WIDTH = 375;
+    function scalePhones() {
+      document.querySelectorAll(".phone-frame").forEach(function (frame) {
+        var phone = frame.querySelector(".phone");
+        if (!phone) return;
+        phone.style.zoom = frame.clientWidth / PHONE_WIDTH;
+      });
+    }
+    scalePhones();
+    window.addEventListener("resize", scalePhones);
+  })();
+
+  (function () {
+    var langSwitch = document.querySelector(".lang-switch");
+    if (!langSwitch) return;
+    document.addEventListener("click", function (event) {
+      if (langSwitch.open && !langSwitch.contains(event.target)) {
+        langSwitch.open = false;
+      }
+    });
+  })();
+</script>
+</body>
+</html>

@@ -19,6 +19,7 @@ LANGUAGES = {
     "de": {"out": "de/index.html", "url": "https://vbrazhnik.github.io/obleek/de/", "og_locale": "de_DE", "asset_base": "../"},
     "es": {"out": "es/index.html", "url": "https://vbrazhnik.github.io/obleek/es/", "og_locale": "es_ES", "asset_base": "../"},
     "fr": {"out": "fr/index.html", "url": "https://vbrazhnik.github.io/obleek/fr/", "og_locale": "fr_FR", "asset_base": "../"},
+    "id": {"out": "id/index.html", "url": "https://vbrazhnik.github.io/obleek/id/", "og_locale": "id_ID", "asset_base": "../"},
     "it": {"out": "it/index.html", "url": "https://vbrazhnik.github.io/obleek/it/", "og_locale": "it_IT", "asset_base": "../"},
     "kk": {"out": "kk/index.html", "url": "https://vbrazhnik.github.io/obleek/kk/", "og_locale": "kk_KZ", "asset_base": "../"},
     "nl": {"out": "nl/index.html", "url": "https://vbrazhnik.github.io/obleek/nl/", "og_locale": "nl_NL", "asset_base": "../"},
@@ -26,6 +27,7 @@ LANGUAGES = {
     "pt": {"out": "pt/index.html", "url": "https://vbrazhnik.github.io/obleek/pt/", "og_locale": "pt_PT", "asset_base": "../"},
     "ro": {"out": "ro/index.html", "url": "https://vbrazhnik.github.io/obleek/ro/", "og_locale": "ro_RO", "asset_base": "../"},
     "sk": {"out": "sk/index.html", "url": "https://vbrazhnik.github.io/obleek/sk/", "og_locale": "sk_SK", "asset_base": "../"},
+    "sr": {"out": "sr/index.html", "url": "https://vbrazhnik.github.io/obleek/sr/", "og_locale": "sr_RS", "asset_base": "../"},
     "tr": {"out": "tr/index.html", "url": "https://vbrazhnik.github.io/obleek/tr/", "og_locale": "tr_TR", "asset_base": "../"},
     "uk": {"out": "uk/index.html", "url": "https://vbrazhnik.github.io/obleek/uk/", "og_locale": "uk_UA", "asset_base": "../"},
 }
@@ -37,6 +39,7 @@ AUTONYMS = {
     "de": "Deutsch",
     "es": "Español",
     "fr": "Français",
+    "id": "Bahasa Indonesia",
     "it": "Italiano",
     "kk": "Қазақша",
     "nl": "Nederlands",
@@ -44,6 +47,7 @@ AUTONYMS = {
     "pt": "Português",
     "ro": "Română",
     "sk": "Slovenčina",
+    "sr": "Српски",
     "tr": "Türkçe",
     "uk": "Українська",
 }
@@ -85,8 +89,8 @@ def include_screens(html):
 
 # Percent signs as the app's NumberFormat.getPercentInstance places them (CLDR patterns).
 PERCENT_FORMAT = {
-    "en": "{}%", "bg": "{}%", "cs": "{}\u00a0%", "de": "{}\u00a0%", "es": "{}\u00a0%", "fr": "{}\u202f%",
-    "it": "{}%", "kk": "{}%", "nl": "{}%", "pl": "{}%", "pt": "{}%", "ro": "{}\u00a0%", "sk": "{}\u00a0%",
+    "en": "{}%", "bg": "{}%", "cs": "{}\u00a0%", "de": "{}\u00a0%", "es": "{}\u00a0%", "fr": "{}\u202f%", "id": "{}%",
+    "it": "{}%", "kk": "{}%", "nl": "{}%", "pl": "{}%", "pt": "{}%", "ro": "{}\u00a0%", "sk": "{}\u00a0%", "sr": "{}%",
     "tr": "%{}", "uk": "{}%",
 }
 
