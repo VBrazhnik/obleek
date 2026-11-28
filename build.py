@@ -34,14 +34,14 @@ LANGUAGES = {
 
 AUTONYMS = {
     "en": "English",
+    "uk": "Українська",
     "bg": "Български",
     "cs": "Čeština",
     "de": "Deutsch",
     "es": "Español",
     "fr": "Français",
-    "id": "Bahasa Indonesia",
     "it": "Italiano",
-    "kk": "Қазақша",
+    "kk": "Қазақ тілі",
     "nl": "Nederlands",
     "pl": "Polski",
     "pt": "Português",
@@ -49,7 +49,7 @@ AUTONYMS = {
     "sk": "Slovenčina",
     "sr": "Српски",
     "tr": "Türkçe",
-    "uk": "Українська",
+    "id": "Bahasa Indonesia",
 }
 
 

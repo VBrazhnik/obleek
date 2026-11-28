@@ -192,7 +192,14 @@ a { color: inherit; }
   padding: 6px;
   margin: 0;
   list-style: none;
-  min-width: 168px;
+  display: grid;
+  width: max-content;
+  grid-template-columns: repeat(2, minmax(124px, auto));
+  column-gap: 4px;
+  max-height: calc(100vh - 96px);
+  max-height: calc(100dvh - 96px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   box-shadow: var(--shadow);
   z-index: 30;
 }
@@ -204,14 +211,22 @@ a { color: inherit; }
   text-decoration: none;
   color: var(--ink);
   font-size: 14px;
+  white-space: nowrap;
 }
 .lang-switch-menu a[aria-current="true"] {
   color: var(--accent-strong);
   font-weight: 700;
 }
 .lang-switch-menu a:hover { color: var(--accent-strong); }
+/* Too narrow for the menu to hang off the button: it aligns with the header's right edge. */
+@media (max-width: 640px) {
+  .site-header .wrap { position: relative; }
+  .lang-switch { position: static; }
+  .lang-switch-menu { top: calc(100% - 10px); right: 24px; }
+}
 @media (max-width: 480px) {
   .lang-switch { margin-right: 6px; }
+  .lang-switch-menu { top: calc(100% - 4px); }
   .lang-switch-btn { width: 44px; height: 44px; font-size: 12.5px; }
 }
 
